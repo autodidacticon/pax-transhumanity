@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-mcp/
+dist-server/
+data/
+*.sqlite
+*.sqlite-*
+.pax-sessions.json
+.pax-sessions.json.*
+.env
+.env.local
+tsconfig.tsbuildinfo
+.DS_Store
+coverage/

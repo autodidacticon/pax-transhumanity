@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pax-transhumanity-remote": {
+      "url": "http://127.0.0.1:3000/mcp",
+      "headers": {
+        "Authorization": "Bearer pax_sk_REPLACE_WITH_YOUR_API_KEY"
+      }
+    },
+    "pax-transhumanity-local-stdio": {
+      "command": "node",
+      "args": ["/Users/richard/git/pax-transhumanity/dist-mcp/stdio.mjs"]
+    }
+  }
+}
